@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kevin Chen — Administrateur systèmes Linux · DevOps junior</title>
+<meta name="description" content="Portfolio de Kevin Chen, administrateur systèmes Linux et DevOps junior : Kubernetes, Proxmox, Zabbix, Ansible, sécurité.">
+<meta name="theme-color" content="#f6f6f3">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-dir="a">
+<a class="skip" href="#main">Aller au contenu</a>
+
+<div class="veil" id="veil" aria-hidden="true">
+  <div class="veil__in">
+    <span class="veil__name">Kevin Chen</span>
+    <span class="veil__meta">Portfolio 2026</span>
+    <i class="veil__rule"></i>
+  </div>
+</div>
+<div class="cursor" id="cursor" aria-hidden="true"></div>
+<div class="progress" id="progress" aria-hidden="true"></div>
+
+<header class="topbar" id="hdr">
+  <a class="brand" href="#top" aria-label="Kevin Chen — retour en haut">
+    <span class="brand__mark" aria-hidden="true"></span>
+    <span class="brand__name">Kevin Chen</span>
+    <span class="brand__sub">Portfolio 2026</span>
+  </a>
+  <nav class="nav" id="nav" aria-label="Navigation principale">
+    <a href="#systemes">Systèmes</a>
+    <a href="#travaux">Travaux</a>
+    <a href="#parcours">Parcours</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <div class="topbar__right">
+    <a class="btn btn--sm" href="#contact">Me contacter</a>
+    <button class="menu" id="menuBtn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero--a" id="top">
+    <div class="hero__top">
+      <p class="eyebrow">Administrateur systèmes Linux · DevOps junior</p>
+      <p class="hero__avail"><span class="dot" aria-hidden="true"></span>Disponible — CDI</p>
+    </div>
+
+    <h1 class="hero__name"><span>Kevin</span><span>Chen</span></h1>
+
+    <div class="hero__grid">
+      <div class="hero__copy">
+        <p class="hero__tag">Infrastructure <em>fiable</em> par défaut.</p>
+        <p class="hero__lede">Deux ans et demi chez <strong>Linagora</strong> à faire tourner un cloud hybride OVH : Kubernetes, Proxmox, Zabbix, Ansible. Et à traquer ce qui casse en silence — comme ces sauvegardes Cassandra cassées depuis dix-huit mois que personne n'avait vues.</p>
+        <div class="actions">
+          <a class="btn btn--fill" href="#travaux" data-magnet>Voir les travaux <span aria-hidden="true">↓</span></a>
+          <a class="btn" href="#parcours" data-magnet>Le parcours</a>
+        </div>
+      </div>
+
+      <div class="system-object" aria-label="Schéma illustratif d'un système supervisé">
+        <div class="system-object__stage" aria-hidden="true">
+          <span class="orbit"></span>
+          <span class="orbit orbit--2"></span>
+          <div class="system-card system-card--core">
+            <span class="mono">Système / état</span>
+            <strong>Nominal</strong>
+            <span class="mono">Zabbix 7 · Grafana · Loki</span>
+            <span class="mono">5 clients supervisés</span>
+          </div>
+          <div class="system-card system-card--observe">
+            <span class="mono">Observer</span><b>Zabbix 7</b><span>6 niveaux d'alerte</span>
+          </div>
+          <div class="system-card system-card--auto">
+            <span class="mono">Automatiser</span><b>Ansible / AWX</b><span>NetBox · inventaire</span>
+          </div>
+          <div class="system-card system-card--sec">
+            <span class="mono">Sécuriser</span><b>OpenBao</b><span>PKI · CrowdSec</span>
+          </div>
+        </div>
+        <p class="system-object__cap">Schéma illustratif — pas une capture de production.</p>
+      </div>
+    </div>
+
+    <div class="hero__facts">
+      <div><b>2,5 ans</b><span>Linagora, alternance</span></div>
+      <div><b>5 clients</b><span>SLA supervisés</span></div>
+      <div><b>18 mois</b><span>Sauvegardes Cassandra retrouvées</span></div>
+    </div>
+  </section>
+
+  <section class="chapters" id="systemes" aria-label="Trois gestes d'infrastructure">
+    <article class="chapter" data-chapter>
+      <div class="chapter__copy">
+        <span class="chapter__num">01 / Observer</span>
+        <h2>Voir venir<br>avant la panne.</h2>
+        <p>Une alerte sans tableau de bord n'est qu'un bruit. J'ai déployé Zabbix de bout en bout, puis construit les vues Grafana et Loki qui rendent l'état du parc lisible pour cinq clients.</p>
+        <ul class="ticks"><li>Zabbix 7</li><li>Grafana</li><li>Loki</li><li>6 niveaux d'alerte</li></ul>
+      </div>
+      <div class="chapter__visual chapter__visual--observe">
+        <div class="viz__head"><span class="mono">Supervision / parc</span><span class="mono">Illustration</span></div>
+        <div class="pane">
+          <div class="pane__top">
+            <span class="pane__led" aria-hidden="true"></span>
+            <span class="pane__title">Parc supervisé</span>
+            <span class="pane__tag">5 clients</span>
+          </div>
+          <ul class="pane__rows">
+            <li>
+              <span class="pane__ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M3 12h4l2.5-6 4 12L16 12h5"/></svg></span>
+              <span class="pane__name">Zabbix 7<small>Collecte · 6 niveaux d'alerte</small></span>
+            </li>
+            <li>
+              <span class="pane__ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M4 19V9M10 19V5M16 19v-7M22 19H2"/></svg></span>
+              <span class="pane__name">Grafana<small>Vues SLA par client</small></span>
+            </li>
+            <li>
+              <span class="pane__ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M5 5h14M5 12h14M5 19h9"/></svg></span>
+              <span class="pane__name">Loki<small>Logs centralisés</small></span>
+            </li>
+          </ul>
+          <p class="pane__foot">De l'agent à la vue</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="chapter" data-chapter>
+      <div class="chapter__copy">
+        <span class="chapter__num">02 / Automatiser</span>
+        <h2>Faire tourner<br>ce qui se répète.</h2>
+        <p>AWX était déjà là. J'ai écrit les playbooks Ansible qui synchronisent Proxmox et OVH vers NetBox, tiennent l'inventaire sécurité du parc à jour et gardent les secrets dans OpenBao.</p>
+        <ul class="ticks"><li>Ansible</li><li>AWX</li><li>NetBox</li><li>OpenBao</li></ul>
+      </div>
+      <div class="chapter__visual chapter__visual--auto">
+        <div class="viz__head"><span class="mono">Automatisation / flux</span><span class="mono">Illustration</span></div>
+        <div class="pane">
+          <div class="pane__top">
+            <span class="pane__led" aria-hidden="true"></span>
+            <span class="pane__title">Tâches planifiées</span>
+            <span class="pane__tag">AWX</span>
+          </div>
+          <ul class="pane__rows">
+            <li>
+              <span class="pane__ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M4 7h13l-3-3M20 17H7l3 3"/></svg></span>
+              <span class="pane__name">Proxmox → NetBox<small>Inventaire des VM et LXC</small></span>
+            </li>
+            <li>
+              <span class="pane__ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M7 18a5 5 0 0 1 0-10 6 6 0 0 1 11.3 1.4A4 4 0 0 1 17 18H7Z"/></svg></span>
+              <span class="pane__name">OVH → NetBox<small>Ressources cloud</small></span>
+            </li>
+            <li>
+              <span class="pane__ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><rect x="4" y="10" width="16" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></span>
+              <span class="pane__name">Secrets → OpenBao<small>Aucun secret en clair</small></span>
+            </li>
+          </ul>
+          <p class="pane__foot">Inventaire à jour</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="chapter" data-chapter>
+      <div class="chapter__copy">
+        <span class="chapter__num">03 / Sécuriser</span>
+        <h2>Fermer la porte<br>avant d'ouvrir.</h2>
+        <p>Certificats centralisés, PKI interne, CrowdSec, Wazuh, durcissement Debian. La sécurité n'est pas une couche posée à la fin : elle tient dans les gestes quotidiens.</p>
+        <ul class="ticks"><li>NPMplus</li><li>Let's Encrypt</li><li>CrowdSec</li><li>Wazuh</li></ul>
+      </div>
+      <div class="chapter__visual chapter__visual--sec">
+        <div class="viz__head"><span class="mono">Sécurité / accès</span><span class="mono">Illustration</span></div>
+        <div class="pane">
+          <div class="pane__top">
+            <span class="pane__led" aria-hidden="true"></span>
+            <span class="pane__title">Accès et surface</span>
+            <span class="pane__tag">Durci</span>
+          </div>
+          <ul class="pane__rows">
+            <li>
+              <span class="pane__ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><rect x="4" y="10" width="16" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></span>
+              <span class="pane__name">NPMplus<small>TLS centralisé · Let's Encrypt</small></span>
+            </li>
+            <li>
+              <span class="pane__ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3 5 6v6c0 4.4 3 7.5 7 9 4-1.5 7-4.6 7-9V6l-7-3Z"/><path d="m9.5 12 1.8 1.8L15 10"/></svg></span>
+              <span class="pane__name">CrowdSec<small>Détection et blocage</small></span>
+            </li>
+            <li>
+              <span class="pane__ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M4 19V5M4 19h16M8 15l3-4 3 2 4-6"/></svg></span>
+              <span class="pane__name">Wazuh<small>Supervision des hôtes</small></span>
+            </li>
+          </ul>
+          <p class="pane__foot">PKI interne · accès nommés</p>
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <section class="section" id="travaux">
+    <header class="section__head" data-reveal>
+      <div><p class="eyebrow">Travaux sélectionnés</p><h2>Six systèmes<br>construits et documentés.</h2></div>
+      <p>Du serveur nu au tableau de bord. Chaque ligne ouvre le contexte, le rôle et ce qui a été livré.</p>
+    </header>
+    <div class="project-list" data-project-list data-reveal></div>
+    <p class="fineprint">Démonstrations visuelles uniquement. Aucune capture de production, aucun logo client.</p>
+  </section>
+
+  <section class="section" id="parcours">
+    <header class="section__head" data-reveal>
+      <div><p class="eyebrow">Parcours</p><h2>De la salle machine<br>au cloud.</h2></div>
+      <p>BTS, école d'ingénieur, alternance. Le même fil : comprendre la couche du dessous avant de monter au-dessus.</p>
+    </header>
+    <div class="path__grid" data-reveal>
+      <article class="path__item"><b>Linagora</b><span>2024 — 2026</span><p>Administrateur système Linux en alternance. Cloud hybride OVH, Kubernetes, Zabbix, Ansible, Proxmox.</p></article>
+      <article class="path__item"><b>EPITECH</b><span>2023 — 2026</span><p>Architecte des systèmes d'information, Bac+5, spécialisation Cloud.</p></article>
+      <article class="path__item"><b>Lycée Jules Ferry</b><span>2021 — 2023</span><p>BTS Systèmes Numériques, informatique et réseaux.</p></article>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="contact__grid">
+      <div data-reveal>
+        <p class="eyebrow">Disponible — CDI</p>
+        <h2>On met les mains<br><em>dans le système ?</em></h2>
+        <p class="contact__lede">Administrateur systèmes Linux ou DevOps junior. Je cherche une équipe qui exploite vraiment, pas une vitrine.</p>
+        <div class="contact__actions">
+          <a class="btn btn--fill" href="https://www.linkedin.com/in/kvn-chn" target="_blank" rel="noopener" data-magnet>Écrire sur LinkedIn <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <dl class="contact__meta" data-reveal>
+        <div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/kvn-chn" target="_blank" rel="noopener">linkedin.com/in/kvn-chn ↗</a></dd></div>
+        <div><dt>Rythme</dt><dd>Sur site, hybride ou remote</dd></div>
+        <div><dt>Langues</dt><dd>FR natif · ZH C2 · EN B2</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <span>© 2026 Kevin Chen</span>
+    <span>Administrateur systèmes Linux · DevOps junior</span>
+    <a href="#top">Retour en haut ↑</a>
+  </footer>
+</main>
+
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle" hidden>
+  <div class="sheet__backdrop" data-sheet-backdrop></div>
+  <div class="sheet__panel">
+    <div class="sheet__scroll" id="sheetScroll">
+      <div class="sheet__top">
+        <span class="sheet__idx" id="sheetIdx">Dossier 01 / 06</span>
+        <button class="sheet__close" id="sheetClose" type="button" aria-label="Fermer le dossier">Fermer ✕</button>
+      </div>
+      <div class="sheet__head">
+        <h2 id="sheetTitle" tabindex="-1">Projet</h2>
+        <p id="sheetLede" class="sheet__lede"></p>
+      </div>
+      <div class="sheet__cols">
+        <div class="sheet__main" id="sheetMain"></div>
+        <aside class="sheet__side" id="sheetSide"></aside>
+      </div>
+      <div class="sheet__next">
+        <span>Dossier suivant</span>
+        <button class="sheet__nextbtn" id="sheetNext" type="button">Suivant →</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
